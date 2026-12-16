@@ -1,2 +1,44 @@
 # Network-infrastructure-portfolio
 Network enterprise project on a two-tier network architecture.
+
+## Overview
+
+The project demonstrates a two-tier enterprise architecture, which consists of and focuses mostly on:
+
+Network segmentation at Layer 2 with security features
+
+- Redundancy at Layer 3
+
+- Network and broadcast domain segmentation
+
+- Single-area dynamic routing
+
+- DHCP server management
+
+# Technologies used in the project:
+
+## Layer 3
+
+- DHCP server / relay
+
+- FHRP (HSRP)
+
+- PAT
+
+- Single-area OSPF 
+
+- Floating static routes
+
+- EtherChannel using PAgP
+
+- Inter-VLAN Routing
+
+## Layer 2
+
+- VLANs
+
+- Rapid Spanning Tree Protocol (RSTP)
+
+- Spanning-Tree Protocol
+
+- Layer 2 Security Features
