@@ -42,6 +42,7 @@
 
 ## Show commands for **DSW2**
 
+**Routing:**
 
 
 ![Routing Table](DSW2_RoutingTable.png)
