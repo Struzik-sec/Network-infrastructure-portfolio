@@ -20,3 +20,10 @@
 - **DHCP** – Automates the process of assigning network information, e.g., IP addresses, DNS servers, and the default gateway (in this case, for each separate VLAN in the topology).
 
 - **EtherChannel** – Provides load balancing between DSWs and redundant physical connections.
+
+## Show commands for **DSW1**
+
+**Routing:**
+
+
+![Routing Table](DSW1_RoutingTable.png)
