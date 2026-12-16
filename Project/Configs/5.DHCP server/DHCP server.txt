@@ -1,0 +1,119 @@
+version 17.6.3
+no service timestamps log datetime msec
+service timestamps debug datetime msec
+no service password-encryption
+!
+hostname Router
+!
+!
+!
+!
+ip dhcp excluded-address 192.168.0.1
+ip dhcp excluded-address 192.168.1.1
+ip dhcp excluded-address 192.168.2.1
+ip dhcp excluded-address 192.168.3.1
+ip dhcp excluded-address 192.168.0.254
+ip dhcp excluded-address 192.168.1.254
+ip dhcp excluded-address 192.168.2.254
+ip dhcp excluded-address 192.168.3.254
+ip dhcp excluded-address 192.168.0.2
+ip dhcp excluded-address 192.168.1.2
+ip dhcp excluded-address 192.168.2.2
+ip dhcp excluded-address 192.168.3.2
+!
+ip dhcp pool VLAN1
+ network 192.168.0.0 255.255.255.0
+ default-router 192.168.0.1
+ option 150 ip 192.168.0.1
+ dns-server 8.8.8.8
+ domain-name wr
+ip dhcp pool VLAN2
+ network 192.168.1.0 255.255.255.0
+ default-router 192.168.1.1
+ dns-server 8.8.8.8
+ domain-name wr
+ip dhcp pool VLAN3
+ network 192.168.2.0 255.255.255.0
+ default-router 192.168.2.1
+ dns-server 8.8.8.8
+ domain-name wr
+ip dhcp pool VLAN4
+ network 192.168.3.0 255.255.255.0
+ default-router 192.168.3.1
+ dns-server 8.8.8.8
+ domain-name wr
+!
+!
+!
+no ip cef
+no ipv6 cef
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface GigabitEthernet0/0/0
+ ip address 10.0.1.1 255.255.255.0
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/0/1
+ ip address 10.0.0.1 255.255.255.0
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/0/2
+ no ip address
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/0/3
+ no ip address
+ duplex auto
+ speed auto
+!
+interface Vlan1
+ no ip address
+!
+router ospf 1
+ log-adjacency-changes
+ network 10.0.1.0 0.0.0.3 area 0
+ network 10.0.0.0 0.0.0.3 area 0
+!
+router rip
+!
+ip classless
+ip route 0.0.0.0 0.0.0.0 10.0.1.2 5
+!
+ip flow-export version 9
+!
+!
+!
+!
+!
+!
+!
+line con 0
+!
+line vty 0 4
+ login
+!
+!
+!
+end
