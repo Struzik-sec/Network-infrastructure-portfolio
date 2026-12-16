@@ -27,3 +27,9 @@
 
 
 ![Routing Table](DSW1_RoutingTable.png)
+
+
+**HSRP:**
+
+
+![HSRP](DSW1_HSRP.png)
