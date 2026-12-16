@@ -33,3 +33,8 @@
 
 
 ![HSRP](DSW1_HSRP.png)
+
+**Etherchannel**
+
+
+![Etherchannel](DSW1_Etherchannel.png)
