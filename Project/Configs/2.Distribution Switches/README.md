@@ -34,7 +34,26 @@
 
 ![HSRP](DSW1_HSRP.png)
 
-**Etherchannel**
+**Etherchannel:**
 
 
 ![Etherchannel](DSW1_Etherchannel.png)
+
+
+## Show commands for **DSW2**
+
+
+
+![Routing Table](DSW2_RoutingTable.png)
+
+
+**HSRP:**
+
+
+![HSRP](DSW2_HSRP.png)
+
+**Etherchannel:**
+
+
+![Etherchannel](DSW2_Etherchannel.png)
+
