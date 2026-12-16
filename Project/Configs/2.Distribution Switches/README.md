@@ -1,1 +1,22 @@
+# Distribution Layer
 
+## Overview
+## Technologies Used
+
+- **Layer 3 Switching** – Provides routing and switching functionality.
+- **Inter-VLAN Routing** – Connectivity between VLANs within a LAN.
+- **HSRP (Hot Standby Router Protocol)** – Provides gateway redundancy.
+- **EtherChannel** – Combines multiple physical links into a logical connection.
+- **DHCP** – Provides automatic IP address assignment, along with DNS and the default gateway.
+
+## Technology Use Cases
+
+- **Layer 3 Switching** – Used to route traffic between different network segments efficiently without requiring an external router for every VLAN. In the topology, a multilayer switch is used for greater flexibility and future network scalability.
+
+- **HSRP** – Provides gateway redundancy using a Virtual IP and Virtual MAC address. In case the active router goes down, the standby router takes over routing operations and becomes the active gateway.
+
+- **OSPF** – Provides better scalability within the network and simplifies the process of adding routes to the enterprise network.
+
+- **DHCP** – Automates the process of assigning network information, e.g., IP addresses, DNS servers, and the default gateway (in this case, for each separate VLAN in the topology).
+
+- **EtherChannel** – Provides load balancing between DSWs and redundant physical connections.
