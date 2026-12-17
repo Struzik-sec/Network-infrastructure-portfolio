@@ -1,1 +1,19 @@
+# Access Layer
 
+## Overview
+- Each switch represents an access point for different VLANs. Switches connect end nodes to the Core/Distribution Layer, which handles Layer 3 traffic. The role of switches is to logically separate the Layer 2 network using VLANs, manage Layer 2 traffic, and provide security.
+## Technologies Used
+
+- **VLAN**
+- **RSTP**
+
+## Technology Use Cases
+
+- **VLAN** - Provides logical segmentation of the network at Layer 2 and reduces broadcast domains, which is an effective way to reduce traffic within a VLAN.
+- **RSTP** - Paired with its technology, it makes it impossible to create Layer 2 loops.
+
+## Security Features
+
+- Moving native VLAN to a different VLAN other than native 1.
+- Creating a separate VLAN for unused switch ports for protection.
+- Disabling DTP auto-negotiation.
