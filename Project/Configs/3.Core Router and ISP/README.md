@@ -8,3 +8,13 @@
 
 # Show commends for Core router
 
+- OSPF:
+
+
+![ospf](../../Diagrams/Core_OSPF.png)
+
+
+- PAT:
+
+
+![PAT](../../Diagrams/Core_PAT.png)
