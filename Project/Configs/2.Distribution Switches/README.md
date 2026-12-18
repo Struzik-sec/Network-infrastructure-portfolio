@@ -26,18 +26,18 @@
 **Routing:**
 
 
-![Routing Table](DSW1_RoutingTable.png)
+![Routing Table](../../Diagrams/DSW1_RoutingTable.png)
 
 
 **HSRP:**
 
 
-![HSRP](DSW1_HSRP.png)
+![HSRP](../../Diagrams/DSW1_HSRP.png)
 
 **Etherchannel:**
 
 
-![Etherchannel](DSW1_Etherchannel.png)
+![Etherchannel](../../Diagrams/DSW1_Etherchannel.png)
 
 
 ## Show commands for **DSW2**
@@ -45,16 +45,16 @@
 **Routing:**
 
 
-![Routing Table](DSW2_RoutingTable.png)
+![Routing Table](../../Diagrams/DSW2_RoutingTable.png)
 
 
 **HSRP:**
 
 
-![HSRP](DSW2_HSRP.png)
+![HSRP](../../Diagrams/DSW2_HSRP.png)
 
 **Etherchannel:**
 
 
-![Etherchannel](DSW2_Etherchannel.png)
+![Etherchannel](../../Diagrams/DSW2_Etherchannel.png)
 
