@@ -1,7 +1,7 @@
 # Network-infrastructure-portfolio
 Network enterprise project on a two-tier network architecture.
 
-# [Two-tier enterprise Project](https://github.com/Struzik-sec/Network-infrastructure-portfolio/tree/507830350f5e776dd5f75dad425f437a1252715f/Project/Configs) 
+# [Two-tier enterprise project](https://github.com/Struzik-sec/Network-infrastructure-portfolio/tree/507830350f5e776dd5f75dad425f437a1252715f/Project/Configs) 
 
 
 ![Topology](Project/Configs/Topology.png)
@@ -48,3 +48,8 @@ Network segmentation at Layer 2 with security features
 
 - Layer 2 Security Features
 
+# Author
+I'm a technology enthusiast interested in computer networking, Cloud services.
+The project shows my practical networking skills, and hands-on networking technology usege 
+Feel free to contact me via e-mail
+- Github: https://github.com/Struzik-sec
