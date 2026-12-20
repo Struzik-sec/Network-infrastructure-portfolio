@@ -4,4 +4,4 @@
 # Show commands for DHCP server
 
 
-![DHCP](../Diagrams/DHCP_server.png)
+![DHCP](../../Diagrams/DHCP_server.png)
