@@ -17,3 +17,17 @@
 - Moving native VLAN to a different VLAN other than native 1.
 - Creating a separate VLAN for unused switch ports for protection.
 - Disabling DTP auto-negotiation.
+
+# Show commands for ASW1:
+
+VLAN:
+
+![VLAN](../../Diagrams/VLAN_ASW1.png)
+
+Interfaces:
+
+![INT](../../Diagrams/VLAN_INT_ASW1.png)
+
+Trunk:
+
+![Trunk](../../Diagrams/VLAN_Trunk_ASW1.png)
