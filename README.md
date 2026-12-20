@@ -20,6 +20,8 @@ Network segmentation at Layer 2 with security features
 
 - DHCP server management
 
+**It is possible to download whole project from file Cisco Packet Tracer.lnk**
+
 # Technologies used in the project:
 
 ## Layer 3
