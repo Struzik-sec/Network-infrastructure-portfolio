@@ -1,7 +1,7 @@
 # Topology overview
 ![Topology](Topology.png)
 # Folders 
-**Each project folder contains a brief summary**
+**Each project folder contains a brief summary and run config**
 
 - [Access Switches](1.Access%20Switches) 
 
