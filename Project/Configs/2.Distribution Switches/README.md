@@ -7,7 +7,8 @@
 - **Inter-VLAN Routing** – Connectivity between VLANs within a LAN.
 - **HSRP (Hot Standby Router Protocol)** – Provides gateway redundancy.
 - **EtherChannel** – Combines multiple physical links into a logical connection.
-- **DHCP** – Provides automatic IP address assignment, along with DNS and the default gateway.
+- **DHCP relay** – Provides automatic IP address assignment, along with DNS and the default gateway. DHCP relay helps with forwarding DORA messages to a DHCP server in a different subnet.
+
 
 ## Technology Use Cases
 
@@ -17,7 +18,7 @@
 
 - **OSPF** – Provides better scalability within the network and simplifies the process of adding routes to the enterprise network.
 
-- **DHCP** – Automates the process of assigning network information, e.g., IP addresses, DNS servers, and the default gateway (in this case, for each separate VLAN in the topology).
+- **DHCP relay** – Automates the process of assigning network information, e.g., IP addresses, DNS servers, and the default gateway (in this case, for each separate VLAN in the topology). DHCP relay helps with forwarding DORA messages to a DHCP server in a different subnet.
 
 - **EtherChannel** – Provides load balancing between DSWs and redundant physical connections.
 
