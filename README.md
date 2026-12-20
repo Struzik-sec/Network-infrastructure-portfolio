@@ -1,6 +1,11 @@
 # Network-infrastructure-portfolio
 Network enterprise project on a two-tier network architecture.
 
+# [Two-tier enterprise Project](https://github.com/Struzik-sec/Network-infrastructure-portfolio/tree/507830350f5e776dd5f75dad425f437a1252715f/Project/Configs) 
+
+
+![Topology](Project/Configs/Topology.png)
+
 ## Overview
 
 The project demonstrates a two-tier enterprise architecture, which consists of and focuses mostly on:
@@ -43,4 +48,3 @@ Network segmentation at Layer 2 with security features
 
 - Layer 2 Security Features
 
-[Two-tier enterprise Project](https://github.com/Struzik-sec/Network-infrastructure-portfolio/tree/507830350f5e776dd5f75dad425f437a1252715f/Project/Configs)
